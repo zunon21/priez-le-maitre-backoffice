@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priez le Maître - Backoffice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="logo.png" alt="Logo Priez le Maître" class="logo">
+            <h1>🙏 Priez le Maître</h1>
+            <p class="subtitle">Backoffice - Gestion des sujets de prière</p>
+        </header>
+        
+        <section class="form-section">
+            <h2>Ajouter un nouveau sujet</h2>
+            <form id="prayerForm">
+                <div class="form-group">
+                    <label for="date">Date :</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="title">Titre du sujet :</label>
+                    <input type="text" id="title" placeholder="Ex: Les étudiants" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Sujet de prière :</label>
+                    <textarea id="subject" rows="4" placeholder="Écrivez le sujet de prière..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="image">Image (optionnelle) :</label>
+                    <input type="file" id="image" accept="image/*">
+                    <small class="help-text">Formats acceptés : JPG, PNG, GIF (max 2Mo)</small>
+                </div>
+
+                <div class="form-group customization-section">
+                    <h3>Personnalisation du texte</h3>
+                    
+                    <div class="customization-controls">
+                        <div class="customization-row">
+                            <label for="fontFamily">Police :</label>
+                            <select id="fontFamily">
+                                <option value="Arial, sans-serif">Arial</option>
+                                <option value="'Times New Roman', serif">Times New Roman</option>
+                                <option value="'Courier New', monospace">Courier New</option>
+                                <option value="Georgia, serif">Georgia</option>
+                                <option value="Verdana, sans-serif">Verdana</option>
+                                <option value="'Comic Sans MS', cursive">Comic Sans</option>
+                            </select>
+                        </div>
+
+                        <div class="customization-row">
+                            <label for="fontSize">Taille :</label>
+                            <input type="range" id="fontSize" min="12" max="32" value="16">
+                            <span id="fontSizeValue">16px</span>
+                        </div>
+
+                        <div class="customization-row">
+                            <label for="fontColor">Couleur :</label>
+                            <input type="color" id="fontColor" value="#333333">
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary">➕ Ajouter ce sujet</button>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <h2>Sujets de prière enregistrés</h2>
+            <div id="prayerList" class="prayer-list"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

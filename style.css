@@ -1,0 +1,364 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+    padding: 20px;
+}
+
+.logo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: contain;
+    object-position: center;
+    border: 5px solid white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    background: white;
+    padding: 10px;
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.subtitle {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+.form-section {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.form-section h2 {
+    color: #8B4513;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #D2691E;
+    padding-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #D2691E;
+}
+
+.help-text {
+    display: block;
+    color: #888;
+    font-size: 0.85em;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(210, 105, 30, 0.4);
+}
+
+.list-section {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.list-section h2 {
+    color: #8B4513;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #D2691E;
+    padding-bottom: 10px;
+}
+
+.prayer-list {
+    display: grid;
+    gap: 20px;
+}
+
+.prayer-card {
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 20px;
+    border-left: 5px solid #D2691E;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.prayer-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.prayer-date {
+    background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 600;
+}
+
+.prayer-title {
+    font-size: 1.3em;
+    color: #333;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.prayer-subject {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.prayer-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin: 10px 0;
+    border: 2px solid #D2691E;
+    background-color: #f9f9f9;
+}
+
+.no-image {
+    color: #999;
+    font-style: italic;
+    padding: 10px;
+    background: #f5f5f5;
+    border-radius: 5px;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.delete-btn {
+    background: #ff4757;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background 0.3s;
+}
+
+.delete-btn:hover {
+    background: #ff6b81;
+}
+
+.empty-message {
+    text-align: center;
+    color: #999;
+    padding: 40px;
+    font-style: italic;
+}
+
+.customization-section {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.customization-section h3 {
+    color: #8B4513;
+    margin-bottom: 15px;
+    font-size: 1.2em;
+}
+
+.customization-controls {
+    display: grid;
+    gap: 15px;
+}
+
+.customization-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.customization-row label {
+    width: 80px;
+    color: #555;
+    font-weight: normal;
+}
+
+.customization-row select,
+.customization-row input[type="range"] {
+    flex: 1;
+    padding: 8px;
+    border: 2px solid #e0e0e0;
+    border-radius: 5px;
+}
+
+.customization-row input[type="color"] {
+    width: 50px;
+    height: 40px;
+    border: 2px solid #e0e0e0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#fontSizeValue {
+    min-width: 50px;
+    color: #8B4513;
+    font-weight: 600;
+}
+
+.text-preview {
+    margin-top: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    border: 2px solid #D2691E;
+}
+
+.text-preview h4 {
+    color: #8B4513;
+    margin-bottom: 10px;
+}
+
+.preview-content {
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 5px;
+    min-height: 60px;
+}
+
+.prayer-counter {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 2px dashed #D2691E;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.counter-display {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #f0f0f0;
+    padding: 8px 15px;
+    border-radius: 25px;
+}
+
+.counter-icon {
+    font-size: 1.2em;
+}
+
+.counter-number {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #8B4513;
+    min-width: 30px;
+    text-align: center;
+}
+
+.counter-label {
+    color: #666;
+    font-size: 0.9em;
+}
+
+.pray-btn {
+    background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.pray-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(210, 105, 30, 0.4);
+}
+
+.pray-btn:active {
+    transform: translateY(0);
+}
+
+.prayer-counter.backoffice {
+    border-top: 2px dashed #D2691E;
+    margin-top: 15px;
+    padding-top: 15px;
+}
+
+.admin-note {
+    margin-top: 10px;
+    color: #8B4513;
+    font-style: italic;
+    text-align: center;
+    background: #f9f9f9;
+    padding: 5px;
+    border-radius: 5px;
+}
